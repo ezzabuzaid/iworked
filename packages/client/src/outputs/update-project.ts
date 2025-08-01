@@ -31,5 +31,3 @@ export type UpdateProject =
     };
 
 export type UpdateProject400 = models.ValidationError;
-
-export type UpdateProject404 = { error: 'Project not found' };

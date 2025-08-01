@@ -21,5 +21,3 @@ export type GetClient = {
 };
 
 export type GetClient400 = models.ValidationError;
-
-export type GetClient404 = { error: 'Client not found' };
